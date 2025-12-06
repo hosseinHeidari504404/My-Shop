@@ -1,0 +1,21 @@
+<Solution>
+  <Folder Name="/src/" />
+  <Folder Name="/src/01-Domain/" />
+  <Folder Name="/src/01-Domain/Core/">
+    <Project Path="DomainCore/DomainCore.csproj" />
+  </Folder>
+  <Folder Name="/src/01-Domain/Services/">
+    <Project Path="DomainAppServices/DomainAppServices.csproj" />
+    <Project Path="DomainServices/DomainServices.csproj" />
+  </Folder>
+  <Folder Name="/src/02-Infrastructure/" />
+  <Folder Name="/src/02-Infrastructure/Data/">
+    <Project Path="DataRepo/DataRepo.csproj" />
+  </Folder>
+  <Folder Name="/src/02-Infrastructure/DB/">
+    <Project Path="Db-Infra/Db-Infra.csproj" />
+  </Folder>
+  <Folder Name="/src/03-EndPoint/">
+    <Project Path="My Shop/My Shop.csproj" />
+  </Folder>
+</Solution>
